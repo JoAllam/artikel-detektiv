@@ -8,7 +8,10 @@ In each case something has been stolen. Listen to the witness, fill in the missi
 
 - 15 cases: 13 grammar lessons and 2 mixed reviews
 - 7 questions, 5 clues and 6 suspects per case
-- English translations to help you follow the story
+- Arabic translations and grammar explanations
+- Sound effects with a mute button
+- Answers and suspects appear in a new order each time
+- Confetti when you solve a case
 - An explanation for right and wrong answers
 - ✅ marks for solved cases, cleared when you refresh or close the tab
 
@@ -38,7 +41,7 @@ In each case something has been stolen. Listen to the witness, fill in the missi
 2. Open `index.html` in your browser.
 3. Choose a case.
 
-No installation or build step is needed. The pixel font loads from Google Fonts, so offline you will see a fallback font.
+No installation or build step is needed. The fonts load from Google Fonts, so offline you will see a fallback font.
 
 ## Project structure
 
